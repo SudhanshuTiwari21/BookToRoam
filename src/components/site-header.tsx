@@ -13,14 +13,14 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-[var(--line)] bg-[rgba(251,250,247,0.88)] backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-        <Link href="/" className="flex items-center gap-3" aria-label={`${company.brandName} home`}>
+        <Link href="/" className="flex items-center" aria-label={`${company.brandName} home`}>
           <Image
-            src="/booktoroam-logo.svg"
+            src="/booktoroam-logo.png"
             alt="Book to Roam"
-            width={180}
-            height={34}
+            width={520}
+            height={97}
             priority
-            className="h-8 w-auto sm:h-9"
+            className="h-11 w-auto sm:h-12"
           />
         </Link>
         <nav className="hidden items-center gap-6 text-sm font-medium text-ink-soft md:flex">

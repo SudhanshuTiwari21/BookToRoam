@@ -8,11 +8,11 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-[1.2fr_1fr_1fr]">
         <div>
           <Image
-            src="/booktoroam-logo.svg"
+            src="/booktoroam-logo.png"
             alt="Book to Roam"
-            width={170}
-            height={32}
-            className="mb-4 h-8 w-auto brightness-0 invert"
+            width={520}
+            height={97}
+            className="mb-4 h-10 w-auto brightness-0 invert"
           />
           <p className="max-w-sm text-sm leading-relaxed text-white/70">
             {company.brandName} is a registered travel agency helping families and businesses plan

@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { company } from "../lib/company";
 
@@ -16,14 +15,9 @@ export default function HomePage() {
         <div className="absolute inset-0 -z-10 bg-gradient-to-b from-[rgba(251,250,247,0.55)] via-[rgba(251,250,247,0.72)] to-[rgba(243,239,231,0.95)]" />
 
         <div className="mx-auto flex min-h-[78vh] max-w-6xl flex-col justify-end px-4 pb-16 pt-20 sm:px-6 sm:pb-20">
-          <Image
-            src="/booktoroam-logo.svg"
-            alt="Book to Roam"
-            width={280}
-            height={52}
-            priority
-            className="mb-8 h-12 w-auto sm:h-14"
-          />
+          <p className="mb-4 text-sm font-semibold uppercase tracking-[0.18em] text-sea-deep">
+            {company.brandName}
+          </p>
           <h1 className="max-w-3xl font-[family-name:var(--font-fraunces)] text-4xl leading-[1.08] tracking-tight text-ink sm:text-5xl md:text-6xl">
             Travel that feels personal, planned with patience.
           </h1>
