@@ -1,0 +1,28 @@
+export const company = {
+  brandName: "Book to Roam",
+  legalName: "BOOKTOROAM",
+  tagline: "Thoughtful travel, planned with care.",
+  email: "booktoroam@gmail.com",
+  phone: "+91 74395 77715",
+  phoneHref: "tel:+917439577715",
+  emailHref: "mailto:booktoroam@gmail.com",
+  whatsappHref: "https://wa.me/917439577715",
+  udyamNumber: "UDYAM-WB-10-0235052",
+  enterpriseType: "Micro Enterprise",
+  majorActivity: "Travel agency, tour operator and reservation services",
+  nicCode: "79110 — Travel agency activities",
+  incorporationDate: "9 March 2024",
+  udyamRegistrationDate: "27 November 2026",
+  unitName: "Jessore Road",
+  addressLines: [
+    "157 Jessore Road",
+    "Ward 19, Ground Floor",
+    "Madhyamgram, Kolkata",
+    "West Bengal 700133, India",
+  ],
+  addressSingle:
+    "157 Jessore Road, Ward 19 Ground Floor, Madhyamgram, Kolkata, West Bengal 700133, India",
+  district: "Kolkata",
+  state: "West Bengal",
+  socialCategory: "General",
+} as const;

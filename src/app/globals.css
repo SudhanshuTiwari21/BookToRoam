@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #10233a;
+  --ink-soft: #3d5166;
+  --sand: #f3efe7;
+  --sand-deep: #e7dfd2;
+  --sea: #0f6e7c;
+  --sea-deep: #0a4f59;
+  --coral: #c45c3e;
+  --paper: #fbfaf7;
+  --line: rgba(16, 35, 58, 0.12);
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-sand: var(--sand);
+  --color-sand-deep: var(--sand-deep);
+  --color-sea: var(--sea);
+  --color-sea-deep: var(--sea-deep);
+  --color-coral: var(--coral);
+  --color-paper: var(--paper);
+  --font-display: var(--font-fraunces);
+  --font-body: var(--font-source-sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(15, 110, 124, 0.12), transparent 55%),
+    radial-gradient(900px 500px at 90% 0%, rgba(196, 92, 62, 0.08), transparent 50%),
+    linear-gradient(180deg, #fbfaf7 0%, #f3efe7 100%);
+  font-family: var(--font-source-sans), "Segoe UI", sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(15, 110, 124, 0.18);
+}
