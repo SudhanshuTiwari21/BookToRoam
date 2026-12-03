@@ -36,6 +36,9 @@ export const metadata: Metadata = {
   icons: {
     icon: "/booktoroam-logo.png",
   },
+  other: {
+    "facebook-domain-verification": "cxxl8onr1ihyjnfqcgjabt4cruy2lg",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
